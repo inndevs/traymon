@@ -67,3 +67,7 @@ Good to know:
 - GPU shows 0% for the first 5 seconds, because it needs two readings to compare.
 - GPU engines that have not been used since boot are checked in turn, to save time. The first use of one,
   such as the video encoder, can take up to about 45 seconds to show.
+
+## License
+
+[MIT](LICENSE)
